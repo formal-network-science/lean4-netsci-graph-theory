@@ -24,11 +24,11 @@ its results are proved by the paper's own arguments, and an audit reports its er
 
 | Family | Papers | Formalized | In progress | Partly covered | To do |
 | --- | ---: | ---: | ---: | ---: | ---: |
-| [1. Degree sequences and realizations](#1-degree-sequences-and-realizations) | 2 | 0 | 0 | 0 | 2 |
-| [2. Paths, cuts and connectivity](#2-paths-cuts-and-connectivity) | 9 | 1 | 0 | 0 | 8 |
-| [3. Counting and graph invariants](#3-counting-and-graph-invariants) | 1 | 0 | 0 | 0 | 1 |
-| [4. Core decomposition and subgraph density](#4-core-decomposition-and-subgraph-density) | 5 | 0 | 0 | 0 | 5 |
-| **All** | **17** | **1** | **0** | **0** | **16** |
+| [1. Degree sequences and realizations](#1-degree-sequences-and-realizations) | 6 | 0 | 0 | 0 | 6 |
+| [2. Paths, cuts and connectivity](#2-paths-cuts-and-connectivity) | 16 | 1 | 0 | 0 | 15 |
+| [3. Counting and graph invariants](#3-counting-and-graph-invariants) | 3 | 0 | 0 | 0 | 3 |
+| [4. Core decomposition and subgraph density](#4-core-decomposition-and-subgraph-density) | 12 | 0 | 0 | 0 | 12 |
+| **All** | **37** | **1** | **0** | **0** | **36** |
 
 <!-- END catalog:summary -->
 
@@ -49,32 +49,52 @@ The starred papers (★) are a shorter route through the field.
 
 ### 1. Degree sequences and realizations
 
+- [ ] ★ Havel (1955), [A remark on the existence of finite graphs](https://doi.org/10.21136/CPM.1955.108220)
+- [ ] Gale (1957), [A theorem on flows in networks](https://doi.org/10.2140/pjm.1957.7.1073)
 - [ ] ★ Hakimi (1962), [On Realizability of a Set of Integers as Degrees of the Vertices of a Linear Graph. I](https://doi.org/10.1137/0110037)
+- [ ] Tripathi, Venugopalan, West (2010), [A short constructive proof of the Erdős–Gallai characterization of graphic lists](https://doi.org/10.1016/j.disc.2009.09.023)
+- [ ] Erdős, Király, Miklós (2013), [On the Swap-Distances of Different Realizations of a Graphical Degree Sequence](https://doi.org/10.1017/S0963548313000096)
 - [ ] Erdős, Hartke, van Iersel, Miklós (2017), [Graph Realizations Constrained by Skeleton Graphs](https://doi.org/10.37236/5459)
 
 ### 2. Paths, cuts and connectivity
 
 - [x] ★ Menger (1927), [Zur allgemeinen Kurventheorie](https://doi.org/10.4064/fm-10-1-96-115): [lean4-menger1927](https://github.com/formal-network-science/lean4-menger1927)
-- [ ] Gomory, Hu (1961), [Multi-Terminal Network Flows](https://doi.org/10.1137/0109047)
+- [ ] ★ Ford, Fulkerson (1956), [Maximal Flow Through a Network](https://doi.org/10.4153/CJM-1956-045-5)
+- [ ] ★ Gomory, Hu (1961), [Multi-Terminal Network Flows](https://doi.org/10.1137/0109047)
 - [ ] Tarjan (1972), [Depth-First Search and Linear Graph Algorithms](https://doi.org/10.1137/0201010)
+- [ ] Goldberg, Tarjan (1988), [A new approach to the maximum-flow problem](https://doi.org/10.1145/48014.61051)
+- [ ] Gallo, Grigoriadis, Tarjan (1989), [A Fast Parametric Maximum Flow Algorithm and Applications](https://doi.org/10.1137/0218003)
 - [ ] Nagamochi, Ibaraki (1992), [Computing Edge-Connectivity in Multigraphs and Capacitated Graphs](https://doi.org/10.1137/0405004)
 - [ ] Nagamochi, Kameda (1996), [Constructing cactus representation for all minimum cuts in an undirected network](https://doi.org/10.15807/jorsj.39.135)
+- [ ] Karger, Stein (1996), [A new approach to the minimum cut problem](https://doi.org/10.1145/234533.234534)
 - [ ] ★ Stoer, Wagner (1997), [A simple min-cut algorithm](https://doi.org/10.1145/263867.263872)
+- [ ] Karger (2000), [Minimum cuts in near-linear time](https://doi.org/10.1145/331605.331608)
 - [ ] Henzinger, Noe, Schulz, Strash (2018), [Practical Minimum Cut Algorithms](https://doi.org/10.1145/3274662)
 - [ ] Henzinger, Noe, Schulz (2019), [Shared-Memory Exact Minimum Cuts](https://doi.org/10.1109/IPDPS.2019.00013)
+- [ ] Kawarabayashi, Thorup (2019), [Deterministic Edge Connectivity in Near-Linear Time](https://doi.org/10.1145/3274663)
 - [ ] Henzinger, Noe, Schulz, Strash (2020), [Finding All Global Minimum Cuts in Practice](https://doi.org/10.4230/LIPIcs.ESA.2020.59)
+- [ ] Henzinger, Rao, Wang (2020), [Local Flow Partitioning for Faster Edge Connectivity](https://doi.org/10.1137/18M1180335)
 
 ### 3. Counting and graph invariants
 
+- [ ] ★ Kirchhoff (1847), [Ueber die Auflösung der Gleichungen, auf welche man bei der Untersuchung der linearen Vertheilung galvanischer Ströme geführt wird](https://doi.org/10.1002/andp.18471481202)
 - [ ] Chaiken (1982), [A Combinatorial Proof of the All Minors Matrix Tree Theorem](https://doi.org/10.1137/0603033)
+- [ ] Wilson (1996), [Generating random spanning trees more quickly than the cover time](https://doi.org/10.1145/237814.237880)
 
 ### 4. Core decomposition and subgraph density
 
 - [ ] ★ Seidman (1983), [Network structure and minimum degree](https://doi.org/10.1016/0378-8733(83)90028-X)
-- [ ] Goldberg (1984), [Finding a Maximum Density Subgraph](https://www2.eecs.berkeley.edu/Pubs/TechRpts/1984/Archive/CSD-84-171.pdf)
-- [ ] Charikar (2000), [Greedy Approximation Algorithms for Finding Dense Components in a Graph](https://doi.org/10.1007/3-540-44436-X_10)
+- [ ] ★ Goldberg (1984), [Finding a Maximum Density Subgraph](https://www2.eecs.berkeley.edu/Pubs/TechRpts/1984/Archive/CSD-84-171.pdf)
+- [ ] ★ Charikar (2000), [Greedy Approximation Algorithms for Finding Dense Components in a Graph](https://doi.org/10.1007/3-540-44436-X_10)
 - [ ] Batagelj, Zaveršnik (2003), [An O(m) Algorithm for Cores Decomposition of Networks](https://arxiv.org/abs/cs/0310049)
+- [ ] Khuller, Saha (2009), [On Finding Dense Subgraphs](https://doi.org/10.1007/978-3-642-02927-1_50)
+- [ ] Bahmani, Kumar, Vassilvitskii (2012), [Densest subgraph in streaming and MapReduce](https://doi.org/10.14778/2140436.2140442)
+- [ ] Danisch, Chan, Sozio (2017), [Large Scale Density-friendly Graph Decomposition via Convex Programming](https://doi.org/10.1145/3038912.3052619)
+- [ ] Tatti (2019), [Density-Friendly Graph Decomposition](https://doi.org/10.1145/3344210)
+- [ ] Boob et al. (2020), [Flowless: Extracting Densest Subgraphs Without Flow Computations](https://doi.org/10.1145/3366423.3380140)
 - [ ] Harb, Quanrud, Chekuri (2022), [Faster and Scalable Algorithms for Densest Subgraph and Decomposition](https://proceedings.neurips.cc/paper_files/paper/2022/hash/ac8fbba029dadca99d6b8c3f913d3ed6-Abstract-Conference.html)
+- [ ] Chekuri, Quanrud, Torres (2022), [Densest Subgraph: Supermodularity, Iterative Peeling, and Flow](https://doi.org/10.1137/1.9781611977073.64)
+- [ ] Lanciano, Miyauchi, Fazzone, Bonchi (2024), [A Survey on the Densest Subgraph Problem and its Variants](https://doi.org/10.1145/3653298)
 
 <!-- END catalog:papers -->
 
