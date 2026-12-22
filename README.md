@@ -24,11 +24,11 @@ its results are proved by the paper's own arguments, and an audit reports its er
 
 | Family | Papers | Formalized | In progress | Partly covered | To do |
 | --- | ---: | ---: | ---: | ---: | ---: |
-| [1. Degree sequences and realizations](#1-degree-sequences-and-realizations) | 6 | 0 | 0 | 0 | 6 |
+| [1. Degree sequences and realizations](#1-degree-sequences-and-realizations) | 6 | 0 | 0 | 2 | 4 |
 | [2. Paths, cuts and connectivity](#2-paths-cuts-and-connectivity) | 16 | 1 | 0 | 0 | 15 |
 | [3. Counting and graph invariants](#3-counting-and-graph-invariants) | 3 | 0 | 0 | 0 | 3 |
 | [4. Core decomposition and subgraph density](#4-core-decomposition-and-subgraph-density) | 12 | 0 | 0 | 0 | 12 |
-| **All** | **37** | **1** | **0** | **0** | **36** |
+| **All** | **37** | **1** | **0** | **2** | **34** |
 
 <!-- END catalog:summary -->
 
@@ -49,9 +49,9 @@ The starred papers (★) are a shorter route through the field.
 
 ### 1. Degree sequences and realizations
 
-- [ ] ★ Havel (1955), [A remark on the existence of finite graphs](https://doi.org/10.21136/CPM.1955.108220)
+- [ ] ★ Havel (1955), [A remark on the existence of finite graphs](https://doi.org/10.21136/CPM.1955.108220), partly covered by lean4-fosdick2018
 - [ ] Gale (1957), [A theorem on flows in networks](https://doi.org/10.2140/pjm.1957.7.1073)
-- [ ] ★ Hakimi (1962), [On Realizability of a Set of Integers as Degrees of the Vertices of a Linear Graph. I](https://doi.org/10.1137/0110037)
+- [ ] ★ Hakimi (1962), [On Realizability of a Set of Integers as Degrees of the Vertices of a Linear Graph. I](https://doi.org/10.1137/0110037), partly covered by lean4-fosdick2018
 - [ ] Tripathi, Venugopalan, West (2010), [A short constructive proof of the Erdős–Gallai characterization of graphic lists](https://doi.org/10.1016/j.disc.2009.09.023)
 - [ ] Erdős, Király, Miklós (2013), [On the Swap-Distances of Different Realizations of a Graphical Degree Sequence](https://doi.org/10.1017/S0963548313000096)
 - [ ] Erdős, Hartke, van Iersel, Miklós (2017), [Graph Realizations Constrained by Skeleton Graphs](https://doi.org/10.37236/5459)

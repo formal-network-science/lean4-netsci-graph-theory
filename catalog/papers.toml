@@ -62,8 +62,11 @@ title = "A remark on the existence of finite graphs"
 url = "https://doi.org/10.21136/CPM.1955.108220"
 kind = "theory"
 root = "Havel1955"
-status = "todo"
+status = "partial"
 starred = true
+covered_by = [
+  { repo = "lean4-fosdick2018", what = "the exchange argument and the theorem that a degree sequence is that of a simple graph if and only if the reduced sequence is, with the reduction at any vertex, and the run of the algorithm to its end (External.Havel1955.graphical_iff_reduce, External.Havel1955.Graphical.exists_run)" },
+]
 
 [[paper]]
 id = "gale1957"
@@ -87,8 +90,11 @@ title = "On Realizability of a Set of Integers as Degrees of the Vertices of a L
 url = "https://doi.org/10.1137/0110037"
 kind = "theory"
 root = "Hakimi1962"
-status = "todo"
+status = "partial"
 starred = true
+covered_by = [
+  { repo = "lean4-fosdick2018", what = "Theorem 5, the reduction at a vertex of the largest degree, as a case of the reduction at any vertex, by Havel's exchange argument (External.Havel1955.graphical_iff_reduce)" },
+]
 
 [[paper]]
 id = "tripathi2010"
