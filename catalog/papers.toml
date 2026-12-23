@@ -1,6 +1,6 @@
 # The papers of this hub, one [[paper]] per repository to be, grouped by family: degree sequences
 # and their realizations, paths, cuts and connectivity, the counting of graphs and graph invariants,
-# and core decompositions and dense subgraphs.
+# core decompositions and dense subgraphs, and graph isomorphism.
 #
 # The citations were checked against Crossref, DataCite, arXiv and the publishers' pages. Each
 # formalization records the exact citation of its paper in its Phase 0, and corrects the entry
@@ -48,14 +48,30 @@ title = "Counting and graph invariants"
 id = 4
 title = "Core decomposition and subgraph density"
 
+[[family]]
+id = 5
+title = "Graph isomorphism"
+
 # ---------------------------------------------------------------------------------------------
 # 1. Degree sequences and realizations
 # ---------------------------------------------------------------------------------------------
 
 [[paper]]
-id = "havel1955"
+id = "petersen1891"
 family = 1
 order = 1
+authors = "Petersen"
+year = "1891"
+title = "Die Theorie der regulären graphs"
+url = "https://doi.org/10.1007/bf02392606"
+kind = "theory"
+root = "Petersen1891"
+status = "todo"
+
+[[paper]]
+id = "havel1955"
+family = 1
+order = 2
 authors = "Havel"
 year = "1955"
 title = "A remark on the existence of finite graphs"
@@ -71,7 +87,7 @@ covered_by = [
 [[paper]]
 id = "gale1957"
 family = 1
-order = 2
+order = 3
 authors = "Gale"
 year = "1957"
 title = "A theorem on flows in networks"
@@ -83,7 +99,7 @@ status = "todo"
 [[paper]]
 id = "ryser1957"
 family = 1
-order = 3
+order = 4
 authors = "Ryser"
 year = "1957"
 title = "Combinatorial Properties of Matrices of Zeros and Ones"
@@ -93,9 +109,23 @@ root = "Ryser1957"
 status = "todo"
 
 [[paper]]
+id = "erdos1960-grafok"
+family = 1
+order = 5
+authors = "Erdős, Gallai"
+year = "1960"
+title = "Gráfok előírt fokú pontokkal (Graphs with prescribed degrees of vertices)"
+url = "https://static.renyi.hu/~p_erdos/1961-05.pdf"
+kind = "theory"
+root = "Erdos1960Grafok"
+status = "todo"
+starred = true
+note = "Matematikai Lapok 11 (1960), 264-274, in Hungarian."
+
+[[paper]]
 id = "hakimi1962"
 family = 1
-order = 4
+order = 6
 authors = "Hakimi"
 year = "1962"
 title = "On Realizability of a Set of Integers as Degrees of the Vertices of a Linear Graph. I"
@@ -111,7 +141,7 @@ covered_by = [
 [[paper]]
 id = "taylor1981"
 family = 1
-order = 5
+order = 7
 authors = "Taylor"
 year = "1981"
 title = "Constrained switchings in graphs"
@@ -121,9 +151,21 @@ root = "Taylor1981"
 status = "todo"
 
 [[paper]]
+id = "kim2009"
+family = 1
+order = 8
+authors = "Kim, Toroczkai, Erdős, Miklós, Székely"
+year = "2009"
+title = "Degree-based graph construction"
+url = "https://doi.org/10.1088/1751-8113/42/39/392001"
+kind = "theory+algorithm"
+root = "Kim2009"
+status = "todo"
+
+[[paper]]
 id = "tripathi2010"
 family = 1
-order = 6
+order = 9
 authors = "Tripathi, Venugopalan, West"
 year = "2010"
 title = "A short constructive proof of the Erdős–Gallai characterization of graphic lists"
@@ -135,7 +177,7 @@ status = "todo"
 [[paper]]
 id = "erdos2013"
 family = 1
-order = 7
+order = 10
 authors = "Erdős, Király, Miklós"
 year = "2013"
 title = "On the Swap-Distances of Different Realizations of a Graphical Degree Sequence"
@@ -145,9 +187,22 @@ root = "Erdos2013"
 status = "todo"
 
 [[paper]]
+id = "amanatidis2015"
+family = 1
+order = 11
+authors = "Amanatidis, Green, Mihail"
+year = "2015"
+title = "Graphic realizations of joint-degree matrices"
+url = "https://arxiv.org/abs/1509.07076"
+kind = "theory"
+root = "Amanatidis2015"
+status = "todo"
+note = "A preprint, on arXiv only (1509.07076)."
+
+[[paper]]
 id = "erdos2017"
 family = 1
-order = 8
+order = 12
 authors = "Erdős, Hartke, van Iersel, Miklós"
 year = "2017"
 title = "Graph Realizations Constrained by Skeleton Graphs"
@@ -249,9 +304,46 @@ root = "Tarjan1972"
 status = "todo"
 
 [[paper]]
-id = "karzanov1986"
+id = "megiddo1974"
 family = 2
 order = 8
+authors = "Megiddo"
+year = "1974"
+title = "Optimal flows in networks with multiple sources and sinks"
+url = "https://doi.org/10.1007/bf01585506"
+kind = "theory+algorithm"
+root = "Megiddo1974"
+status = "todo"
+
+[[paper]]
+id = "dinitz1976"
+family = 2
+order = 9
+authors = "Dinitz, Karzanov, Lomonosov"
+year = "1976"
+title = "On the structure of a family of minimum weighted cuts in a graph"
+url = "https://alexander-karzanov.net/ScannedOld/76_cactus_transl.pdf"
+kind = "theory"
+root = "Dinitz1976"
+status = "todo"
+note = "In Studies in Discrete Optimization, Nauka, Moscow (1976), pp. 290-306; in Russian."
+
+[[paper]]
+id = "bhatt1984"
+family = 2
+order = 10
+authors = "Bhatt, Leighton"
+year = "1984"
+title = "A framework for solving VLSI graph layout problems"
+url = "https://doi.org/10.1016/0022-0000(84)90071-0"
+kind = "theory+algorithm"
+root = "Bhatt1984"
+status = "todo"
+
+[[paper]]
+id = "karzanov1986"
+family = 2
+order = 11
 authors = "Karzanov, Timofeev"
 year = "1986"
 title = "Efficient algorithm for finding all minimal edge cuts of a nonoriented graph"
@@ -263,7 +355,7 @@ status = "todo"
 [[paper]]
 id = "goldberg1988"
 family = 2
-order = 9
+order = 12
 authors = "Goldberg, Tarjan"
 year = "1988"
 title = "A new approach to the maximum-flow problem"
@@ -275,7 +367,7 @@ status = "todo"
 [[paper]]
 id = "gallo1989"
 family = 2
-order = 10
+order = 13
 authors = "Gallo, Grigoriadis, Tarjan"
 year = "1989"
 title = "A Fast Parametric Maximum Flow Algorithm and Applications"
@@ -287,7 +379,7 @@ status = "todo"
 [[paper]]
 id = "gusfield1990"
 family = 2
-order = 11
+order = 14
 authors = "Gusfield"
 year = "1990"
 title = "Very Simple Methods for All Pairs Network Flow Analysis"
@@ -299,7 +391,7 @@ status = "todo"
 [[paper]]
 id = "padberg1990"
 family = 2
-order = 12
+order = 15
 authors = "Padberg, Rinaldi"
 year = "1990"
 title = "An efficient algorithm for the minimum capacity cut problem"
@@ -311,7 +403,7 @@ status = "todo"
 [[paper]]
 id = "nagamochi1992"
 family = 2
-order = 13
+order = 16
 authors = "Nagamochi, Ibaraki"
 year = "1992"
 title = "Computing Edge-Connectivity in Multigraphs and Capacitated Graphs"
@@ -323,7 +415,7 @@ status = "todo"
 [[paper]]
 id = "nagamochi1992-sparse"
 family = 2
-order = 14
+order = 17
 authors = "Nagamochi, Ibaraki"
 year = "1992"
 title = "A linear-time algorithm for finding a sparse k-connected spanning subgraph of a k-connected graph"
@@ -333,9 +425,34 @@ root = "Nagamochi1992Sparse"
 status = "todo"
 
 [[paper]]
+id = "karger1993"
+family = 2
+order = 18
+authors = "Karger"
+year = "1993"
+title = "Global min-cuts in RNC, and other ramifications of a simple min-cut algorithm"
+url = "https://dl.acm.org/doi/10.5555/313559.313605"
+kind = "theory+algorithm"
+root = "Karger1993"
+status = "todo"
+note = "In the 4th Annual ACM-SIAM Symposium on Discrete Algorithms (SODA 1993), pp. 21-30."
+
+[[paper]]
+id = "leighton1994"
+family = 2
+order = 19
+authors = "Leighton, Maggs, Rao"
+year = "1994"
+title = "Packet routing and job-shop scheduling in O(congestion + dilation) steps"
+url = "https://doi.org/10.1007/bf01215349"
+kind = "theory"
+root = "Leighton1994"
+status = "todo"
+
+[[paper]]
 id = "gabow1995"
 family = 2
-order = 15
+order = 20
 authors = "Gabow"
 year = "1995"
 title = "A Matroid Approach to Finding Edge Connectivity and Packing Arborescences"
@@ -347,7 +464,7 @@ status = "todo"
 [[paper]]
 id = "nagamochi1996"
 family = 2
-order = 16
+order = 21
 authors = "Nagamochi, Kameda"
 year = "1996"
 title = "Constructing cactus representation for all minimum cuts in an undirected network"
@@ -359,7 +476,7 @@ status = "todo"
 [[paper]]
 id = "karger1996"
 family = 2
-order = 17
+order = 22
 authors = "Karger, Stein"
 year = "1996"
 title = "A new approach to the minimum cut problem"
@@ -371,7 +488,7 @@ status = "todo"
 [[paper]]
 id = "stoer1997"
 family = 2
-order = 18
+order = 23
 authors = "Stoer, Wagner"
 year = "1997"
 title = "A simple min-cut algorithm"
@@ -384,7 +501,7 @@ starred = true
 [[paper]]
 id = "karger2000"
 family = 2
-order = 19
+order = 24
 authors = "Karger"
 year = "2000"
 title = "Minimum cuts in near-linear time"
@@ -394,9 +511,21 @@ root = "Karger2000"
 status = "todo"
 
 [[paper]]
+id = "kempe2002"
+family = 2
+order = 25
+authors = "Kempe, Kleinberg, Kumar"
+year = "2002"
+title = "Connectivity and Inference Problems for Temporal Networks"
+url = "https://doi.org/10.1006/jcss.2002.1829"
+kind = "theory+algorithm"
+root = "Kempe2002"
+status = "todo"
+
+[[paper]]
 id = "henzinger2018"
 family = 2
-order = 20
+order = 26
 authors = "Henzinger, Noe, Schulz, Strash"
 year = "2018"
 title = "Practical Minimum Cut Algorithms"
@@ -408,7 +537,7 @@ status = "todo"
 [[paper]]
 id = "henzinger2019"
 family = 2
-order = 21
+order = 27
 authors = "Henzinger, Noe, Schulz"
 year = "2019"
 title = "Shared-Memory Exact Minimum Cuts"
@@ -421,7 +550,7 @@ note = "In the 2019 IEEE International Parallel and Distributed Processing Sympo
 [[paper]]
 id = "kawarabayashi2019"
 family = 2
-order = 22
+order = 28
 authors = "Kawarabayashi, Thorup"
 year = "2019"
 title = "Deterministic Edge Connectivity in Near-Linear Time"
@@ -433,7 +562,7 @@ status = "todo"
 [[paper]]
 id = "henzinger2020"
 family = 2
-order = 23
+order = 29
 authors = "Henzinger, Noe, Schulz, Strash"
 year = "2020"
 title = "Finding All Global Minimum Cuts in Practice"
@@ -446,13 +575,115 @@ note = "In the 28th Annual European Symposium on Algorithms (ESA 2020), LIPIcs 1
 [[paper]]
 id = "henzinger2020-flow"
 family = 2
-order = 24
+order = 30
 authors = "Henzinger, Rao, Wang"
 year = "2020"
 title = "Local Flow Partitioning for Faster Edge Connectivity"
 url = "https://doi.org/10.1137/18M1180335"
 kind = "theory+algorithm"
 root = "Henzinger2020Flow"
+status = "todo"
+
+[[paper]]
+id = "chekuri2020"
+family = 2
+order = 31
+authors = "Chekuri, Quanrud, Xu"
+year = "2020"
+title = "LP Relaxation and Tree Packing for Minimum k-Cut"
+url = "https://doi.org/10.1137/19m1299359"
+kind = "theory"
+root = "Chekuri2020"
+status = "todo"
+
+[[paper]]
+id = "abboud2021"
+family = 2
+order = 32
+authors = "Abboud, Krauthgamer, Trabelsi"
+year = "2021"
+title = "Subcubic algorithms for Gomory–Hu tree in unweighted graphs"
+url = "https://doi.org/10.1145/3406325.3451073"
+kind = "theory+algorithm"
+root = "Abboud2021"
+status = "todo"
+note = "In the 53rd Annual ACM SIGACT Symposium on Theory of Computing (STOC 2021), pp. 1725-1737."
+
+[[paper]]
+id = "li2021"
+family = 2
+order = 33
+authors = "Li"
+year = "2021"
+title = "Deterministic mincut in almost-linear time"
+url = "https://doi.org/10.1145/3406325.3451114"
+kind = "theory+algorithm"
+root = "Li2021"
+status = "todo"
+note = "In the 53rd Annual ACM SIGACT Symposium on Theory of Computing (STOC 2021), pp. 384-395."
+
+[[paper]]
+id = "saranurak2021"
+family = 2
+order = 34
+authors = "Saranurak"
+year = "2021"
+title = "A Simple Deterministic Algorithm for Edge Connectivity"
+url = "https://doi.org/10.1137/1.9781611976496.9"
+kind = "theory+algorithm"
+root = "Saranurak2021"
+status = "todo"
+note = "In the 4th Symposium on Simplicity in Algorithms (SOSA 2021), pp. 85-92."
+
+[[paper]]
+id = "chen2022-flow"
+family = 2
+order = 35
+authors = "Chen, Kyng, Liu, Peng, Probst Gutenberg, Sachdeva"
+year = "2022"
+title = "Maximum Flow and Minimum-Cost Flow in Almost-Linear Time"
+url = "https://doi.org/10.1109/focs54457.2022.00064"
+kind = "theory+algorithm"
+root = "Chen2022Flow"
+status = "todo"
+note = "In the 2022 IEEE 63rd Annual Symposium on Foundations of Computer Science (FOCS 2022), pp. 612-623."
+
+[[paper]]
+id = "cen2024"
+family = 2
+order = 36
+authors = "Cen, He, Li, Panigrahi"
+year = "2024"
+title = "Beyond the Quadratic Time Barrier for Network Unreliability"
+url = "https://doi.org/10.1137/1.9781611977912.62"
+kind = "theory+algorithm"
+root = "Cen2024"
+status = "todo"
+note = "In the 2024 Annual ACM-SIAM Symposium on Discrete Algorithms (SODA 2024), pp. 1542-1567."
+
+[[paper]]
+id = "he2024"
+family = 2
+order = 37
+authors = "He, Huang, Saranurak"
+year = "2024"
+title = "Cactus Representations in Polylogarithmic Max-flow via Maximal Isolating Mincuts"
+url = "https://doi.org/10.1137/1.9781611977912.60"
+kind = "theory+algorithm"
+root = "He2024"
+status = "todo"
+note = "In the 2024 Annual ACM-SIAM Symposium on Discrete Algorithms (SODA 2024), pp. 1465-1502."
+
+[[paper]]
+id = "li2025"
+family = 2
+order = 38
+authors = "Li, Panigrahi"
+year = "2025"
+title = "Deterministic Minimum Cut in Poly-logarithmic Maximum Flows"
+url = "https://doi.org/10.1145/3744737"
+kind = "theory+algorithm"
+root = "Li2025"
 status = "todo"
 
 # ---------------------------------------------------------------------------------------------
@@ -473,9 +704,21 @@ status = "todo"
 starred = true
 
 [[paper]]
-id = "tutte1948"
+id = "borchardt1860"
 family = 3
 order = 2
+authors = "Borchardt"
+year = "1860"
+title = "Ueber eine der Interpolation entsprechende Darstellung der Eliminations-Resultante"
+url = "https://doi.org/10.1515/crll.1860.57.111"
+kind = "theory"
+root = "Borchardt1860"
+status = "todo"
+
+[[paper]]
+id = "tutte1948"
+family = 3
+order = 3
 authors = "Tutte"
 year = "1948"
 title = "The dissection of equilateral triangles into equilateral triangles"
@@ -485,9 +728,22 @@ root = "Tutte1948"
 status = "todo"
 
 [[paper]]
+id = "renyi1959-remarks"
+family = 3
+order = 4
+authors = "Rényi"
+year = "1959"
+title = "Some remarks on the theory of trees"
+url = "https://real.mtak.hu/200905/"
+kind = "theory"
+root = "Renyi1959Remarks"
+status = "todo"
+note = "Publications of the Mathematical Institute of the Hungarian Academy of Sciences 4 (1959), 73-85."
+
+[[paper]]
 id = "chaiken1982"
 family = 3
-order = 3
+order = 5
 authors = "Chaiken"
 year = "1982"
 title = "A Combinatorial Proof of the All Minors Matrix Tree Theorem"
@@ -499,7 +755,7 @@ status = "todo"
 [[paper]]
 id = "wilson1996"
 family = 3
-order = 4
+order = 6
 authors = "Wilson"
 year = "1996"
 title = "Generating random spanning trees more quickly than the cover time"
@@ -508,14 +764,39 @@ kind = "theory+algorithm"
 root = "Wilson1996"
 status = "todo"
 
+[[paper]]
+id = "chudnovsky2007"
+family = 3
+order = 7
+authors = "Chudnovsky, Seymour"
+year = "2007"
+title = "The roots of the independence polynomial of a clawfree graph"
+url = "https://doi.org/10.1016/j.jctb.2006.06.001"
+kind = "theory"
+root = "Chudnovsky2007"
+status = "todo"
+
 # ---------------------------------------------------------------------------------------------
 # 4. Core decomposition and subgraph density
 # ---------------------------------------------------------------------------------------------
 
 [[paper]]
-id = "luce1949"
+id = "turan1941"
 family = 4
 order = 1
+authors = "Turán"
+year = "1941"
+title = "Egy gráfelméleti szélsőértékfeladatról (On an extremal problem in graph theory)"
+url = "https://real-j.mtak.hu/7297/"
+kind = "theory"
+root = "Turan1941"
+status = "todo"
+note = "Matematikai és Fizikai Lapok 48 (1941), 436-452; in Hungarian."
+
+[[paper]]
+id = "luce1949"
+family = 4
+order = 2
 authors = "Luce, Perry"
 year = "1949"
 title = "A Method of Matrix Analysis of Group Structure"
@@ -527,7 +808,7 @@ status = "todo"
 [[paper]]
 id = "luce1950"
 family = 4
-order = 2
+order = 3
 authors = "Luce"
 year = "1950"
 title = "Connectivity and Generalized Cliques in Sociometric Group Structure"
@@ -539,7 +820,7 @@ status = "todo"
 [[paper]]
 id = "alba1973"
 family = 4
-order = 3
+order = 4
 authors = "Alba"
 year = "1973"
 title = "A graph-theoretic definition of a sociometric clique"
@@ -551,7 +832,7 @@ status = "todo"
 [[paper]]
 id = "seidman1978"
 family = 4
-order = 4
+order = 5
 authors = "Seidman, Foster"
 year = "1978"
 title = "A graph-theoretic generalization of the clique concept"
@@ -563,7 +844,7 @@ status = "todo"
 [[paper]]
 id = "seidman1983"
 family = 4
-order = 5
+order = 6
 authors = "Seidman"
 year = "1983"
 title = "Network structure and minimum degree"
@@ -576,7 +857,7 @@ starred = true
 [[paper]]
 id = "matula1983"
 family = 4
-order = 6
+order = 7
 authors = "Matula, Beck"
 year = "1983"
 title = "Smallest-last ordering and clustering and graph coloring algorithms"
@@ -588,7 +869,7 @@ status = "todo"
 [[paper]]
 id = "goldberg1984"
 family = 4
-order = 7
+order = 8
 authors = "Goldberg"
 year = "1984"
 title = "Finding a Maximum Density Subgraph"
@@ -602,7 +883,7 @@ note = "Technical report UCB/CSD-84-171, Computer Science Division, University o
 [[paper]]
 id = "charikar2000"
 family = 4
-order = 8
+order = 9
 authors = "Charikar"
 year = "2000"
 title = "Greedy Approximation Algorithms for Finding Dense Components in a Graph"
@@ -616,7 +897,7 @@ note = "In Approximation Algorithms for Combinatorial Optimization (APPROX 2000)
 [[paper]]
 id = "batagelj2003"
 family = 4
-order = 9
+order = 10
 authors = "Batagelj, Zaveršnik"
 year = "2003"
 title = "An O(m) Algorithm for Cores Decomposition of Networks"
@@ -629,7 +910,7 @@ note = "A preprint, arXiv cs/0310049 (2003). Its journal version is Batagelj, Za
 [[paper]]
 id = "khuller2009"
 family = 4
-order = 10
+order = 11
 authors = "Khuller, Saha"
 year = "2009"
 title = "On Finding Dense Subgraphs"
@@ -641,7 +922,7 @@ status = "todo"
 [[paper]]
 id = "andersen2009-dense"
 family = 4
-order = 11
+order = 12
 authors = "Andersen, Chellapilla"
 year = "2009"
 title = "Finding Dense Subgraphs with Size Bounds"
@@ -653,7 +934,7 @@ status = "todo"
 [[paper]]
 id = "bahmani2012"
 family = 4
-order = 12
+order = 13
 authors = "Bahmani, Kumar, Vassilvitskii"
 year = "2012"
 title = "Densest subgraph in streaming and MapReduce"
@@ -665,7 +946,7 @@ status = "todo"
 [[paper]]
 id = "danisch2017"
 family = 4
-order = 13
+order = 14
 authors = "Danisch, Chan, Sozio"
 year = "2017"
 title = "Large Scale Density-friendly Graph Decomposition via Convex Programming"
@@ -677,7 +958,7 @@ status = "todo"
 [[paper]]
 id = "tatti2019"
 family = 4
-order = 14
+order = 15
 authors = "Tatti"
 year = "2019"
 title = "Density-Friendly Graph Decomposition"
@@ -689,7 +970,7 @@ status = "todo"
 [[paper]]
 id = "boob2020"
 family = 4
-order = 15
+order = 16
 authors = "Boob et al."
 year = "2020"
 title = "Flowless: Extracting Densest Subgraphs Without Flow Computations"
@@ -701,7 +982,7 @@ status = "todo"
 [[paper]]
 id = "harb2022"
 family = 4
-order = 16
+order = 17
 authors = "Harb, Quanrud, Chekuri"
 year = "2022"
 title = "Faster and Scalable Algorithms for Densest Subgraph and Decomposition"
@@ -714,7 +995,7 @@ note = "In Advances in Neural Information Processing Systems 35 (NeurIPS 2022), 
 [[paper]]
 id = "chekuri2022"
 family = 4
-order = 17
+order = 18
 authors = "Chekuri, Quanrud, Torres"
 year = "2022"
 title = "Densest Subgraph: Supermodularity, Iterative Peeling, and Flow"
@@ -726,7 +1007,7 @@ status = "todo"
 [[paper]]
 id = "lanciano2024"
 family = 4
-order = 18
+order = 19
 authors = "Lanciano, Miyauchi, Fazzone, Bonchi"
 year = "2024"
 title = "A Survey on the Densest Subgraph Problem and its Variants"
@@ -734,3 +1015,45 @@ url = "https://doi.org/10.1145/3653298"
 kind = "survey"
 root = "Lanciano2024"
 status = "todo"
+
+# ---------------------------------------------------------------------------------------------
+# 5. Graph isomorphism
+# ---------------------------------------------------------------------------------------------
+
+[[paper]]
+id = "babai1980"
+family = 5
+order = 1
+authors = "Babai, Erdős, Selkow"
+year = "1980"
+title = "Random Graph Isomorphism"
+url = "https://doi.org/10.1137/0209047"
+kind = "theory+algorithm"
+root = "Babai1980"
+status = "todo"
+
+[[paper]]
+id = "cai1992"
+family = 5
+order = 2
+authors = "Cai, Fürer, Immerman"
+year = "1992"
+title = "An optimal lower bound on the number of variables for graph identification"
+url = "https://doi.org/10.1007/bf01305232"
+kind = "theory"
+root = "Cai1992"
+status = "todo"
+
+[[paper]]
+id = "babai2016"
+family = 5
+order = 3
+authors = "Babai"
+year = "2016"
+title = "Graph Isomorphism in Quasipolynomial Time"
+url = "https://doi.org/10.1145/2897518.2897542"
+kind = "theory+algorithm"
+root = "Babai2016"
+status = "todo"
+starred = true
+note = "An extended abstract in the 48th Annual ACM Symposium on Theory of Computing (STOC 2016), pp. 684-697; the full paper is arXiv 1512.03547."
