@@ -25,11 +25,11 @@ its results are proved by the paper's own arguments, and an audit reports its er
 | Family | Papers | Formalized | In progress | Partly covered | To do |
 | --- | ---: | ---: | ---: | ---: | ---: |
 | [1. Degree sequences and realizations](#1-degree-sequences-and-realizations) | 16 | 0 | 0 | 2 | 14 |
-| [2. Paths, cuts and connectivity](#2-paths-cuts-and-connectivity) | 47 | 1 | 0 | 0 | 46 |
+| [2. Paths, cuts and connectivity](#2-paths-cuts-and-connectivity) | 49 | 1 | 0 | 0 | 48 |
 | [3. Counting and graph invariants](#3-counting-and-graph-invariants) | 13 | 0 | 0 | 0 | 13 |
 | [4. Extremal problems](#4-extremal-problems) | 3 | 0 | 0 | 0 | 3 |
 | [5. Graph isomorphism](#5-graph-isomorphism) | 4 | 0 | 0 | 0 | 4 |
-| **All** | **83** | **1** | **0** | **2** | **80** |
+| **All** | **85** | **1** | **0** | **2** | **82** |
 
 <!-- END catalog:summary -->
 
@@ -94,12 +94,14 @@ The starred papers (★) are a shorter route through the field.
 - [ ] Tardos, Vazirani (1993), [Improved bounds for the max-flow min-multicut ratio for planar and K_{r,r}-free graphs](https://doi.org/10.1016/0020-0190(93)90228-2)
 - [ ] Leighton, Maggs, Rao (1994), [Packet routing and job-shop scheduling in O(congestion + dilation) steps](https://doi.org/10.1007/bf01215349)
 - [ ] Nagamochi, Kameda (1994), [Canonical cactus representation for minimum cuts](https://doi.org/10.1007/bf03167227)
+- [ ] Nagamochi, Ono, Ibaraki (1994), [Implementing an efficient minimum capacity cut algorithm](https://doi.org/10.1007/BF01582226)
 - [ ] Gabow (1995), [A Matroid Approach to Finding Edge Connectivity and Packing Arborescences](https://doi.org/10.1006/jcss.1995.1022)
 - [ ] Nagamochi, Kameda (1996), [Constructing cactus representation for all minimum cuts in an undirected network](https://doi.org/10.15807/jorsj.39.135)
 - [ ] Karger, Stein (1996), [A new approach to the minimum cut problem](https://doi.org/10.1145/234533.234534)
 - [ ] ★ Stoer, Wagner (1997), [A simple min-cut algorithm](https://doi.org/10.1145/263867.263872)
 - [ ] Karger (2000), [Minimum cuts in near-linear time](https://doi.org/10.1145/331605.331608)
 - [ ] Even, Naor, Schieber, Zosin (2000), [Approximating minimum subset feedback sets in undirected graphs with applications](https://doi.org/10.1137/s0895480195291874)
+- [ ] Nagamochi, Nakao, Ibaraki (2000), [A fast algorithm for cactus representations of minimum cuts](https://doi.org/10.1007/BF03167346)
 - [ ] Kempe, Kleinberg, Kumar (2002), [Connectivity and Inference Problems for Temporal Networks](https://doi.org/10.1006/jcss.2002.1829)
 - [ ] Chlebík, Chlebíková (2006), [Complexity of approximating bounded variants of optimization problems](https://doi.org/10.1016/j.tcs.2005.11.029)
 - [ ] Gabow (2016), [The minset-poset approach to representations of graph connectivity](https://doi.org/10.1145/2764909)

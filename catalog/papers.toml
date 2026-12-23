@@ -573,9 +573,21 @@ root = "Nagamochi1994"
 status = "todo"
 
 [[paper]]
-id = "gabow1995"
+id = "nagamochi1994-mincut"
 family = 2
 order = 26
+authors = "Nagamochi, Ono, Ibaraki"
+year = "1994"
+title = "Implementing an efficient minimum capacity cut algorithm"
+url = "https://doi.org/10.1007/BF01582226"
+kind = "theory+algorithm"
+root = "Nagamochi1994MinCut"
+status = "todo"
+
+[[paper]]
+id = "gabow1995"
+family = 2
+order = 27
 authors = "Gabow"
 year = "1995"
 title = "A Matroid Approach to Finding Edge Connectivity and Packing Arborescences"
@@ -587,7 +599,7 @@ status = "todo"
 [[paper]]
 id = "nagamochi1996"
 family = 2
-order = 27
+order = 28
 authors = "Nagamochi, Kameda"
 year = "1996"
 title = "Constructing cactus representation for all minimum cuts in an undirected network"
@@ -599,7 +611,7 @@ status = "todo"
 [[paper]]
 id = "karger1996"
 family = 2
-order = 28
+order = 29
 authors = "Karger, Stein"
 year = "1996"
 title = "A new approach to the minimum cut problem"
@@ -611,7 +623,7 @@ status = "todo"
 [[paper]]
 id = "stoer1997"
 family = 2
-order = 29
+order = 30
 authors = "Stoer, Wagner"
 year = "1997"
 title = "A simple min-cut algorithm"
@@ -624,7 +636,7 @@ starred = true
 [[paper]]
 id = "karger2000"
 family = 2
-order = 30
+order = 31
 authors = "Karger"
 year = "2000"
 title = "Minimum cuts in near-linear time"
@@ -636,7 +648,7 @@ status = "todo"
 [[paper]]
 id = "even2000"
 family = 2
-order = 31
+order = 32
 authors = "Even, Naor, Schieber, Zosin"
 year = "2000"
 title = "Approximating minimum subset feedback sets in undirected graphs with applications"
@@ -646,9 +658,21 @@ root = "Even2000"
 status = "todo"
 
 [[paper]]
+id = "nagamochi2000"
+family = 2
+order = 33
+authors = "Nagamochi, Nakao, Ibaraki"
+year = "2000"
+title = "A fast algorithm for cactus representations of minimum cuts"
+url = "https://doi.org/10.1007/BF03167346"
+kind = "theory+algorithm"
+root = "Nagamochi2000"
+status = "todo"
+
+[[paper]]
 id = "kempe2002"
 family = 2
-order = 32
+order = 34
 authors = "Kempe, Kleinberg, Kumar"
 year = "2002"
 title = "Connectivity and Inference Problems for Temporal Networks"
@@ -660,7 +684,7 @@ status = "todo"
 [[paper]]
 id = "chlebik2006"
 family = 2
-order = 33
+order = 35
 authors = "Chlebík, Chlebíková"
 year = "2006"
 title = "Complexity of approximating bounded variants of optimization problems"
@@ -672,7 +696,7 @@ status = "todo"
 [[paper]]
 id = "gabow2016"
 family = 2
-order = 34
+order = 36
 authors = "Gabow"
 year = "2016"
 title = "The minset-poset approach to representations of graph connectivity"
@@ -684,7 +708,7 @@ status = "todo"
 [[paper]]
 id = "henzinger2018"
 family = 2
-order = 35
+order = 37
 authors = "Henzinger, Noe, Schulz, Strash"
 year = "2018"
 title = "Practical Minimum Cut Algorithms"
@@ -696,7 +720,7 @@ status = "todo"
 [[paper]]
 id = "henzinger2019"
 family = 2
-order = 36
+order = 38
 authors = "Henzinger, Noe, Schulz"
 year = "2019"
 title = "Shared-Memory Exact Minimum Cuts"
@@ -709,7 +733,7 @@ note = "In the 2019 IEEE International Parallel and Distributed Processing Sympo
 [[paper]]
 id = "kawarabayashi2019"
 family = 2
-order = 37
+order = 39
 authors = "Kawarabayashi, Thorup"
 year = "2019"
 title = "Deterministic Edge Connectivity in Near-Linear Time"
@@ -721,7 +745,7 @@ status = "todo"
 [[paper]]
 id = "henzinger2020"
 family = 2
-order = 38
+order = 40
 authors = "Henzinger, Noe, Schulz, Strash"
 year = "2020"
 title = "Finding All Global Minimum Cuts in Practice"
@@ -734,7 +758,7 @@ note = "In the 28th Annual European Symposium on Algorithms (ESA 2020), LIPIcs 1
 [[paper]]
 id = "henzinger2020-flow"
 family = 2
-order = 39
+order = 41
 authors = "Henzinger, Rao, Wang"
 year = "2020"
 title = "Local Flow Partitioning for Faster Edge Connectivity"
@@ -746,7 +770,7 @@ status = "todo"
 [[paper]]
 id = "chekuri2020"
 family = 2
-order = 40
+order = 42
 authors = "Chekuri, Quanrud, Xu"
 year = "2020"
 title = "LP Relaxation and Tree Packing for Minimum k-Cut"
@@ -758,7 +782,7 @@ status = "todo"
 [[paper]]
 id = "abboud2021"
 family = 2
-order = 41
+order = 43
 authors = "Abboud, Krauthgamer, Trabelsi"
 year = "2021"
 title = "Subcubic algorithms for Gomory–Hu tree in unweighted graphs"
@@ -771,7 +795,7 @@ note = "In the 53rd Annual ACM SIGACT Symposium on Theory of Computing (STOC 202
 [[paper]]
 id = "li2021"
 family = 2
-order = 42
+order = 44
 authors = "Li"
 year = "2021"
 title = "Deterministic mincut in almost-linear time"
@@ -784,7 +808,7 @@ note = "In the 53rd Annual ACM SIGACT Symposium on Theory of Computing (STOC 202
 [[paper]]
 id = "saranurak2021"
 family = 2
-order = 43
+order = 45
 authors = "Saranurak"
 year = "2021"
 title = "A Simple Deterministic Algorithm for Edge Connectivity"
@@ -797,7 +821,7 @@ note = "In the 4th Symposium on Simplicity in Algorithms (SOSA 2021), pp. 85-92.
 [[paper]]
 id = "chen2022-flow"
 family = 2
-order = 44
+order = 46
 authors = "Chen, Kyng, Liu, Peng, Probst Gutenberg, Sachdeva"
 year = "2022"
 title = "Maximum Flow and Minimum-Cost Flow in Almost-Linear Time"
@@ -810,7 +834,7 @@ note = "In the 2022 IEEE 63rd Annual Symposium on Foundations of Computer Scienc
 [[paper]]
 id = "cen2024"
 family = 2
-order = 45
+order = 47
 authors = "Cen, He, Li, Panigrahi"
 year = "2024"
 title = "Beyond the Quadratic Time Barrier for Network Unreliability"
@@ -823,7 +847,7 @@ note = "In the 2024 Annual ACM-SIAM Symposium on Discrete Algorithms (SODA 2024)
 [[paper]]
 id = "he2024"
 family = 2
-order = 46
+order = 48
 authors = "He, Huang, Saranurak"
 year = "2024"
 title = "Cactus Representations in Polylogarithmic Max-flow via Maximal Isolating Mincuts"
@@ -836,7 +860,7 @@ note = "In the 2024 Annual ACM-SIAM Symposium on Discrete Algorithms (SODA 2024)
 [[paper]]
 id = "li2025"
 family = 2
-order = 47
+order = 49
 authors = "Li, Panigrahi"
 year = "2025"
 title = "Deterministic Minimum Cut in Poly-logarithmic Maximum Flows"
