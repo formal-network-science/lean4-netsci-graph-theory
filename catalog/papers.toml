@@ -300,7 +300,10 @@ title = "Maximal Flow Through a Network"
 url = "https://doi.org/10.4153/CJM-1956-045-5"
 kind = "theory+algorithm"
 root = "Ford1956"
-status = "todo"
+status = "partial"
+covered_by = [
+  { repo = "lean4-nagamochi1992", what = "the max-flow min-cut theorem for undirected networks with real capacities, from the theorem of CSLib Frontier (External.MaxFlowMinCut)" },
+]
 starred = true
 
 [[paper]]
@@ -509,7 +512,9 @@ title = "Computing Edge-Connectivity in Multigraphs and Capacitated Graphs"
 url = "https://doi.org/10.1137/0405004"
 kind = "theory+algorithm"
 root = "Nagamochi1992"
-status = "todo"
+status = "formalized"
+commit = "8b0d817a1ef2a510cde1fa489c44a80cf36e13da"
+builds_on = ["nagamochi1992-sparse", "ford1956"]
 
 [[paper]]
 id = "nagamochi1992-sparse"
@@ -521,7 +526,10 @@ title = "A linear-time algorithm for finding a sparse k-connected spanning subgr
 url = "https://doi.org/10.1007/BF01758778"
 kind = "theory+algorithm"
 root = "Nagamochi1992Sparse"
-status = "todo"
+status = "partial"
+covered_by = [
+  { repo = "lean4-nagamochi1992", what = "the edge-connectivity part: the partition of the edges into maximal spanning forests, its computation by the procedure FOREST with its running time, Lemmas 2.1, 2.4 and 2.6 in the forms the paper cites, and the sparse k-edge-connected subgraph (External.NagamochiIbaraki1992Sparse, lemma3_2_time, sparse_time); not Section 3, on node-connectivity" },
+]
 
 [[paper]]
 id = "karger1993"

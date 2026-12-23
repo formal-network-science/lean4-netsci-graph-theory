@@ -25,11 +25,11 @@ its results are proved by the paper's own arguments, and an audit reports its er
 | Family | Papers | Formalized | In progress | Partly covered | To do |
 | --- | ---: | ---: | ---: | ---: | ---: |
 | [1. Degree sequences and realizations](#1-degree-sequences-and-realizations) | 16 | 0 | 0 | 2 | 14 |
-| [2. Paths, cuts and connectivity](#2-paths-cuts-and-connectivity) | 49 | 1 | 0 | 0 | 48 |
+| [2. Paths, cuts and connectivity](#2-paths-cuts-and-connectivity) | 49 | 2 | 0 | 2 | 45 |
 | [3. Counting and graph invariants](#3-counting-and-graph-invariants) | 13 | 0 | 0 | 0 | 13 |
 | [4. Extremal problems](#4-extremal-problems) | 3 | 0 | 0 | 0 | 3 |
 | [5. Graph isomorphism](#5-graph-isomorphism) | 4 | 0 | 0 | 0 | 4 |
-| **All** | **85** | **1** | **0** | **2** | **82** |
+| **All** | **85** | **2** | **0** | **4** | **79** |
 
 <!-- END catalog:summary -->
 
@@ -71,7 +71,7 @@ The starred papers (★) are a shorter route through the field.
 
 - [x] ★ Menger (1927), [Zur allgemeinen Kurventheorie](https://doi.org/10.4064/fm-10-1-96-115): [lean4-menger1927](https://github.com/formal-network-science/lean4-menger1927)
 - [ ] Whitney (1932), [Congruent Graphs and the Connectivity of Graphs](https://doi.org/10.2307/2371086)
-- [ ] ★ Ford, Fulkerson (1956), [Maximal Flow Through a Network](https://doi.org/10.4153/CJM-1956-045-5)
+- [ ] ★ Ford, Fulkerson (1956), [Maximal Flow Through a Network](https://doi.org/10.4153/CJM-1956-045-5), partly covered by lean4-nagamochi1992
 - [ ] ★ Gomory, Hu (1961), [Multi-Terminal Network Flows](https://doi.org/10.1137/0109047)
 - [ ] Nash-Williams (1961), [Edge-Disjoint Spanning Trees of Finite Graphs](https://doi.org/10.1112/jlms/s1-36.1.445)
 - [ ] Tutte (1961), [On the Problem of Decomposing a Graph into n Connected Factors](https://doi.org/10.1112/jlms/s1-36.1.221)
@@ -88,8 +88,8 @@ The starred papers (★) are a shorter route through the field.
 - [ ] Gusfield (1990), [Very Simple Methods for All Pairs Network Flow Analysis](https://doi.org/10.1137/0219009)
 - [ ] Padberg, Rinaldi (1990), [An efficient algorithm for the minimum capacity cut problem](https://doi.org/10.1007/BF01580850)
 - [ ] Naor, Vazirani (1991), [Representing and enumerating edge connectivity cuts in RNC](https://doi.org/10.1007/bfb0028269)
-- [ ] Nagamochi, Ibaraki (1992), [Computing Edge-Connectivity in Multigraphs and Capacitated Graphs](https://doi.org/10.1137/0405004)
-- [ ] Nagamochi, Ibaraki (1992), [A linear-time algorithm for finding a sparse k-connected spanning subgraph of a k-connected graph](https://doi.org/10.1007/BF01758778)
+- [x] Nagamochi, Ibaraki (1992), [Computing Edge-Connectivity in Multigraphs and Capacitated Graphs](https://doi.org/10.1137/0405004): [lean4-nagamochi1992](https://github.com/formal-network-science/lean4-nagamochi1992)
+- [ ] Nagamochi, Ibaraki (1992), [A linear-time algorithm for finding a sparse k-connected spanning subgraph of a k-connected graph](https://doi.org/10.1007/BF01758778), partly covered by lean4-nagamochi1992
 - [ ] Karger (1993), [Global min-cuts in RNC, and other ramifications of a simple min-cut algorithm](https://dl.acm.org/doi/10.5555/313559.313605)
 - [ ] Tardos, Vazirani (1993), [Improved bounds for the max-flow min-multicut ratio for planar and K_{r,r}-free graphs](https://doi.org/10.1016/0020-0190(93)90228-2)
 - [ ] Leighton, Maggs, Rao (1994), [Packet routing and job-shop scheduling in O(congestion + dilation) steps](https://doi.org/10.1007/bf01215349)
