@@ -3,8 +3,8 @@
 [![CI](https://github.com/formal-network-science/lean4-netsci-graph-theory/actions/workflows/ci.yml/badge.svg)](https://github.com/formal-network-science/lean4-netsci-graph-theory/actions/workflows/ci.yml)
 
 Lean 4 formalizations of papers on graph theory as network science uses it: degree sequences and
-their realizations, paths, cuts and connectivity, the counting of graphs, core decompositions and
-dense subgraphs, and graph isomorphism.
+their realizations, paths, cuts and connectivity, the counting of graphs, extremal problems, and
+graph isomorphism.
 
 This repository is a hub of theory in the collection rooted at
 [lean4-netsci](https://github.com/formal-network-science/lean4-netsci). It holds the library [`NetSciGraphTheory`](NetSciGraphTheory), for what two or more of its
@@ -27,9 +27,9 @@ its results are proved by the paper's own arguments, and an audit reports its er
 | [1. Degree sequences and realizations](#1-degree-sequences-and-realizations) | 12 | 0 | 0 | 2 | 10 |
 | [2. Paths, cuts and connectivity](#2-paths-cuts-and-connectivity) | 38 | 1 | 0 | 0 | 37 |
 | [3. Counting and graph invariants](#3-counting-and-graph-invariants) | 7 | 0 | 0 | 0 | 7 |
-| [4. Core decomposition and subgraph density](#4-core-decomposition-and-subgraph-density) | 19 | 0 | 0 | 0 | 19 |
+| [4. Extremal problems](#4-extremal-problems) | 1 | 0 | 0 | 0 | 1 |
 | [5. Graph isomorphism](#5-graph-isomorphism) | 3 | 0 | 0 | 0 | 3 |
-| **All** | **79** | **1** | **0** | **2** | **76** |
+| **All** | **61** | **1** | **0** | **2** | **58** |
 
 <!-- END catalog:summary -->
 
@@ -114,27 +114,9 @@ The starred papers (★) are a shorter route through the field.
 - [ ] Wilson (1996), [Generating random spanning trees more quickly than the cover time](https://doi.org/10.1145/237814.237880)
 - [ ] Chudnovsky, Seymour (2007), [The roots of the independence polynomial of a clawfree graph](https://doi.org/10.1016/j.jctb.2006.06.001)
 
-### 4. Core decomposition and subgraph density
+### 4. Extremal problems
 
 - [ ] Turán (1941), [Egy gráfelméleti szélsőértékfeladatról (On an extremal problem in graph theory)](https://real-j.mtak.hu/7297/)
-- [ ] Luce, Perry (1949), [A Method of Matrix Analysis of Group Structure](https://doi.org/10.1007/BF02289146)
-- [ ] Luce (1950), [Connectivity and Generalized Cliques in Sociometric Group Structure](https://doi.org/10.1007/BF02289199)
-- [ ] Alba (1973), [A graph-theoretic definition of a sociometric clique](https://doi.org/10.1080/0022250X.1973.9989826)
-- [ ] Seidman, Foster (1978), [A graph-theoretic generalization of the clique concept](https://doi.org/10.1080/0022250X.1978.9989883)
-- [ ] ★ Seidman (1983), [Network structure and minimum degree](https://doi.org/10.1016/0378-8733(83)90028-X)
-- [ ] Matula, Beck (1983), [Smallest-last ordering and clustering and graph coloring algorithms](https://doi.org/10.1145/2402.322385)
-- [ ] ★ Goldberg (1984), [Finding a Maximum Density Subgraph](https://www2.eecs.berkeley.edu/Pubs/TechRpts/1984/Archive/CSD-84-171.pdf)
-- [ ] ★ Charikar (2000), [Greedy Approximation Algorithms for Finding Dense Components in a Graph](https://doi.org/10.1007/3-540-44436-X_10)
-- [ ] Batagelj, Zaveršnik (2003), [An O(m) Algorithm for Cores Decomposition of Networks](https://arxiv.org/abs/cs/0310049)
-- [ ] Khuller, Saha (2009), [On Finding Dense Subgraphs](https://doi.org/10.1007/978-3-642-02927-1_50)
-- [ ] Andersen, Chellapilla (2009), [Finding Dense Subgraphs with Size Bounds](https://doi.org/10.1007/978-3-540-95995-3_3)
-- [ ] Bahmani, Kumar, Vassilvitskii (2012), [Densest subgraph in streaming and MapReduce](https://doi.org/10.14778/2140436.2140442)
-- [ ] Danisch, Chan, Sozio (2017), [Large Scale Density-friendly Graph Decomposition via Convex Programming](https://doi.org/10.1145/3038912.3052619)
-- [ ] Tatti (2019), [Density-Friendly Graph Decomposition](https://doi.org/10.1145/3344210)
-- [ ] Boob et al. (2020), [Flowless: Extracting Densest Subgraphs Without Flow Computations](https://doi.org/10.1145/3366423.3380140)
-- [ ] Harb, Quanrud, Chekuri (2022), [Faster and Scalable Algorithms for Densest Subgraph and Decomposition](https://proceedings.neurips.cc/paper_files/paper/2022/hash/ac8fbba029dadca99d6b8c3f913d3ed6-Abstract-Conference.html)
-- [ ] Chekuri, Quanrud, Torres (2022), [Densest Subgraph: Supermodularity, Iterative Peeling, and Flow](https://doi.org/10.1137/1.9781611977073.64)
-- [ ] Lanciano, Miyauchi, Fazzone, Bonchi (2024), [A Survey on the Densest Subgraph Problem and its Variants](https://doi.org/10.1145/3653298)
 
 ### 5. Graph isomorphism
 
