@@ -24,12 +24,12 @@ its results are proved by the paper's own arguments, and an audit reports its er
 
 | Family | Papers | Formalized | In progress | Partly covered | To do |
 | --- | ---: | ---: | ---: | ---: | ---: |
-| [1. Degree sequences and realizations](#1-degree-sequences-and-realizations) | 12 | 0 | 0 | 2 | 10 |
-| [2. Paths, cuts and connectivity](#2-paths-cuts-and-connectivity) | 38 | 1 | 0 | 0 | 37 |
-| [3. Counting and graph invariants](#3-counting-and-graph-invariants) | 7 | 0 | 0 | 0 | 7 |
-| [4. Extremal problems](#4-extremal-problems) | 1 | 0 | 0 | 0 | 1 |
-| [5. Graph isomorphism](#5-graph-isomorphism) | 3 | 0 | 0 | 0 | 3 |
-| **All** | **61** | **1** | **0** | **2** | **58** |
+| [1. Degree sequences and realizations](#1-degree-sequences-and-realizations) | 16 | 0 | 0 | 2 | 14 |
+| [2. Paths, cuts and connectivity](#2-paths-cuts-and-connectivity) | 47 | 1 | 0 | 0 | 46 |
+| [3. Counting and graph invariants](#3-counting-and-graph-invariants) | 13 | 0 | 0 | 0 | 13 |
+| [4. Extremal problems](#4-extremal-problems) | 3 | 0 | 0 | 0 | 3 |
+| [5. Graph isomorphism](#5-graph-isomorphism) | 4 | 0 | 0 | 0 | 4 |
+| **All** | **83** | **1** | **0** | **2** | **80** |
 
 <!-- END catalog:summary -->
 
@@ -51,11 +51,15 @@ The starred papers (★) are a shorter route through the field.
 ### 1. Degree sequences and realizations
 
 - [ ] Petersen (1891), [Die Theorie der regulären graphs](https://doi.org/10.1007/bf02392606)
+- [ ] Landau (1953), [On dominance relations and the structure of animal societies: III. The condition for a score structure](https://doi.org/10.1007/bf02476378)
+- [ ] Tutte (1954), [A Short Proof of the Factor Theorem for Finite Graphs](https://doi.org/10.4153/cjm-1954-033-3)
 - [ ] ★ Havel (1955), [A remark on the existence of finite graphs](https://doi.org/10.21136/CPM.1955.108220), partly covered by lean4-fosdick2018
 - [ ] Gale (1957), [A theorem on flows in networks](https://doi.org/10.2140/pjm.1957.7.1073)
 - [ ] Ryser (1957), [Combinatorial Properties of Matrices of Zeros and Ones](https://doi.org/10.4153/CJM-1957-044-3)
 - [ ] ★ Erdős, Gallai (1960), [Gráfok előírt fokú pontokkal (Graphs with prescribed degrees of vertices)](https://static.renyi.hu/~p_erdos/1961-05.pdf)
 - [ ] ★ Hakimi (1962), [On Realizability of a Set of Integers as Degrees of the Vertices of a Linear Graph. I](https://doi.org/10.1137/0110037), partly covered by lean4-fosdick2018
+- [ ] Kleitman, Wang (1973), [Algorithms for constructing graphs and digraphs with given valences and factors](https://doi.org/10.1016/0012-365x(73)90037-x)
+- [ ] Eggleton, Holton (1979), [The graph of type (0, ∞, ∞) realizations of a graphic sequence](https://doi.org/10.1007/bfb0102683)
 - [ ] Taylor (1981), [Constrained switchings in graphs](https://doi.org/10.1007/bfb0091828)
 - [ ] Kim, Toroczkai, Erdős, Miklós, Székely (2009), [Degree-based graph construction](https://doi.org/10.1088/1751-8113/42/39/392001)
 - [ ] Tripathi, Venugopalan, West (2010), [A short constructive proof of the Erdős–Gallai characterization of graphic lists](https://doi.org/10.1016/j.disc.2009.09.023)
@@ -72,24 +76,33 @@ The starred papers (★) are a shorter route through the field.
 - [ ] Nash-Williams (1961), [Edge-Disjoint Spanning Trees of Finite Graphs](https://doi.org/10.1112/jlms/s1-36.1.445)
 - [ ] Tutte (1961), [On the Problem of Decomposing a Graph into n Connected Factors](https://doi.org/10.1112/jlms/s1-36.1.221)
 - [ ] Tarjan (1972), [Depth-First Search and Linear Graph Algorithms](https://doi.org/10.1137/0201010)
+- [ ] Edmonds, Karp (1972), [Theoretical Improvements in Algorithmic Efficiency for Network Flow Problems](https://doi.org/10.1145/321694.321699)
 - [ ] Megiddo (1974), [Optimal flows in networks with multiple sources and sinks](https://doi.org/10.1007/bf01585506)
 - [ ] Dinitz, Karzanov, Lomonosov (1976), [On the structure of a family of minimum weighted cuts in a graph](https://alexander-karzanov.net/ScannedOld/76_cactus_transl.pdf)
+- [ ] Garey, Johnson, Stockmeyer (1976), [Some simplified NP-complete graph problems](https://doi.org/10.1016/0304-3975(76)90059-1)
 - [ ] Bhatt, Leighton (1984), [A framework for solving VLSI graph layout problems](https://doi.org/10.1016/0022-0000(84)90071-0)
 - [ ] Karzanov, Timofeev (1986), [Efficient algorithm for finding all minimal edge cuts of a nonoriented graph](https://doi.org/10.1007/BF01074775)
+- [ ] Matula (1987), [Determining edge connectivity in O(nm)](https://doi.org/10.1109/sfcs.1987.19)
 - [ ] Goldberg, Tarjan (1988), [A new approach to the maximum-flow problem](https://doi.org/10.1145/48014.61051)
 - [ ] Gallo, Grigoriadis, Tarjan (1989), [A Fast Parametric Maximum Flow Algorithm and Applications](https://doi.org/10.1137/0218003)
 - [ ] Gusfield (1990), [Very Simple Methods for All Pairs Network Flow Analysis](https://doi.org/10.1137/0219009)
 - [ ] Padberg, Rinaldi (1990), [An efficient algorithm for the minimum capacity cut problem](https://doi.org/10.1007/BF01580850)
+- [ ] Naor, Vazirani (1991), [Representing and enumerating edge connectivity cuts in RNC](https://doi.org/10.1007/bfb0028269)
 - [ ] Nagamochi, Ibaraki (1992), [Computing Edge-Connectivity in Multigraphs and Capacitated Graphs](https://doi.org/10.1137/0405004)
 - [ ] Nagamochi, Ibaraki (1992), [A linear-time algorithm for finding a sparse k-connected spanning subgraph of a k-connected graph](https://doi.org/10.1007/BF01758778)
 - [ ] Karger (1993), [Global min-cuts in RNC, and other ramifications of a simple min-cut algorithm](https://dl.acm.org/doi/10.5555/313559.313605)
+- [ ] Tardos, Vazirani (1993), [Improved bounds for the max-flow min-multicut ratio for planar and K_{r,r}-free graphs](https://doi.org/10.1016/0020-0190(93)90228-2)
 - [ ] Leighton, Maggs, Rao (1994), [Packet routing and job-shop scheduling in O(congestion + dilation) steps](https://doi.org/10.1007/bf01215349)
+- [ ] Nagamochi, Kameda (1994), [Canonical cactus representation for minimum cuts](https://doi.org/10.1007/bf03167227)
 - [ ] Gabow (1995), [A Matroid Approach to Finding Edge Connectivity and Packing Arborescences](https://doi.org/10.1006/jcss.1995.1022)
 - [ ] Nagamochi, Kameda (1996), [Constructing cactus representation for all minimum cuts in an undirected network](https://doi.org/10.15807/jorsj.39.135)
 - [ ] Karger, Stein (1996), [A new approach to the minimum cut problem](https://doi.org/10.1145/234533.234534)
 - [ ] ★ Stoer, Wagner (1997), [A simple min-cut algorithm](https://doi.org/10.1145/263867.263872)
 - [ ] Karger (2000), [Minimum cuts in near-linear time](https://doi.org/10.1145/331605.331608)
+- [ ] Even, Naor, Schieber, Zosin (2000), [Approximating minimum subset feedback sets in undirected graphs with applications](https://doi.org/10.1137/s0895480195291874)
 - [ ] Kempe, Kleinberg, Kumar (2002), [Connectivity and Inference Problems for Temporal Networks](https://doi.org/10.1006/jcss.2002.1829)
+- [ ] Chlebík, Chlebíková (2006), [Complexity of approximating bounded variants of optimization problems](https://doi.org/10.1016/j.tcs.2005.11.029)
+- [ ] Gabow (2016), [The minset-poset approach to representations of graph connectivity](https://doi.org/10.1145/2764909)
 - [ ] Henzinger, Noe, Schulz, Strash (2018), [Practical Minimum Cut Algorithms](https://doi.org/10.1145/3274662)
 - [ ] Henzinger, Noe, Schulz (2019), [Shared-Memory Exact Minimum Cuts](https://doi.org/10.1109/IPDPS.2019.00013)
 - [ ] Kawarabayashi, Thorup (2019), [Deterministic Edge Connectivity in Near-Linear Time](https://doi.org/10.1145/3274663)
@@ -109,17 +122,26 @@ The starred papers (★) are a shorter route through the field.
 - [ ] ★ Kirchhoff (1847), [Ueber die Auflösung der Gleichungen, auf welche man bei der Untersuchung der linearen Vertheilung galvanischer Ströme geführt wird](https://doi.org/10.1002/andp.18471481202)
 - [ ] Borchardt (1860), [Ueber eine der Interpolation entsprechende Darstellung der Eliminations-Resultante](https://doi.org/10.1515/crll.1860.57.111)
 - [ ] Tutte (1948), [The dissection of equilateral triangles into equilateral triangles](https://doi.org/10.1017/S030500410002449X)
+- [ ] Riddell, Uhlenbeck (1953), [On the theory of the virial development of the equation of state of monoatomic gases](https://doi.org/10.1063/1.1698742)
+- [ ] Gilbert (1956), [Enumeration of labelled graphs](https://doi.org/10.4153/cjm-1956-046-2)
 - [ ] Rényi (1959), [Some remarks on the theory of trees](https://real.mtak.hu/200905/)
+- [ ] Heilmann, Lieb (1972), [Theory of monomer-dimer systems](https://doi.org/10.1007/bf01877590)
+- [ ] Godsil (1981), [Matchings and walks in graphs](https://doi.org/10.1002/jgt.3190050310)
+- [ ] Godsil, Gutman (1981), [On the matching polynomial of a graph](https://zbmath.org/0476.05060)
 - [ ] Chaiken (1982), [A Combinatorial Proof of the All Minors Matrix Tree Theorem](https://doi.org/10.1137/0603033)
+- [ ] Knuth, Pittel (1989), [A recurrence related to trees](https://doi.org/10.1090/s0002-9939-1989-0949878-9)
 - [ ] Wilson (1996), [Generating random spanning trees more quickly than the cover time](https://doi.org/10.1145/237814.237880)
 - [ ] Chudnovsky, Seymour (2007), [The roots of the independence polynomial of a clawfree graph](https://doi.org/10.1016/j.jctb.2006.06.001)
 
 ### 4. Extremal problems
 
 - [ ] Turán (1941), [Egy gráfelméleti szélsőértékfeladatról (On an extremal problem in graph theory)](https://real-j.mtak.hu/7297/)
+- [ ] Harper (1966), [Optimal numberings and isoperimetric problems on graphs](https://doi.org/10.1016/s0021-9800(66)80059-5)
+- [ ] Henning, Yeo (2007), [Tight lower bounds on the size of a maximum matching in a regular graph](https://doi.org/10.1007/s00373-007-0757-5)
 
 ### 5. Graph isomorphism
 
+- [ ] Mathon (1979), [A note on the graph isomorphism counting problem](https://doi.org/10.1016/0020-0190(79)90004-8)
 - [ ] Babai, Erdős, Selkow (1980), [Random Graph Isomorphism](https://doi.org/10.1137/0209047)
 - [ ] Cai, Fürer, Immerman (1992), [An optimal lower bound on the number of variables for graph identification](https://doi.org/10.1007/bf01305232)
 - [ ] ★ Babai (2016), [Graph Isomorphism in Quasipolynomial Time](https://doi.org/10.1145/2897518.2897542)
