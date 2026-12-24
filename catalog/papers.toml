@@ -390,7 +390,7 @@ url = "https://alexander-karzanov.net/ScannedOld/76_syst-min-cuts_001.pdf"
 kind = "theory"
 root = "Dinitz1976"
 status = "formalized"
-commit = "fcb46bd87e9db1f3d9872b7b5ee412c0fe11c970"
+commit = "91fd6c4ff67be8c58c64193d98ec17d2b1e2668c"
 note = "In Studies in Discrete Optimization (A. A. Fridman, ed.), Nauka, Moscow (1976), pp. 290-306; in Russian. English translation of Sections 1 to 5 by A. V. Karzanov: https://alexander-karzanov.net/ScannedOld/76_cactus_transl.pdf"
 
 [[paper]]
