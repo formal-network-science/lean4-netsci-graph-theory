@@ -385,12 +385,13 @@ family = 2
 order = 10
 authors = "Dinitz, Karzanov, Lomonosov"
 year = "1976"
-title = "On the structure of a family of minimum weighted cuts in a graph"
-url = "https://alexander-karzanov.net/ScannedOld/76_cactus_transl.pdf"
+title = "On the structure of the system of minimum edge cuts of a graph"
+url = "https://alexander-karzanov.net/ScannedOld/76_syst-min-cuts_001.pdf"
 kind = "theory"
 root = "Dinitz1976"
-status = "todo"
-note = "In Studies in Discrete Optimization, Nauka, Moscow (1976), pp. 290-306; in Russian."
+status = "formalized"
+commit = "fcb46bd87e9db1f3d9872b7b5ee412c0fe11c970"
+note = "In Studies in Discrete Optimization (A. A. Fridman, ed.), Nauka, Moscow (1976), pp. 290-306; in Russian. English translation of Sections 1 to 5 by A. V. Karzanov: https://alexander-karzanov.net/ScannedOld/76_cactus_transl.pdf"
 
 [[paper]]
 id = "garey1976"

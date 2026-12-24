@@ -25,11 +25,11 @@ its results are proved by the paper's own arguments, and an audit reports its er
 | Family | Papers | Formalized | In progress | Partly covered | To do |
 | --- | ---: | ---: | ---: | ---: | ---: |
 | [1. Degree sequences and realizations](#1-degree-sequences-and-realizations) | 16 | 0 | 0 | 2 | 14 |
-| [2. Paths, cuts and connectivity](#2-paths-cuts-and-connectivity) | 49 | 2 | 0 | 2 | 45 |
+| [2. Paths, cuts and connectivity](#2-paths-cuts-and-connectivity) | 49 | 3 | 0 | 2 | 44 |
 | [3. Counting and graph invariants](#3-counting-and-graph-invariants) | 13 | 0 | 0 | 0 | 13 |
 | [4. Extremal problems](#4-extremal-problems) | 3 | 0 | 0 | 0 | 3 |
 | [5. Graph isomorphism](#5-graph-isomorphism) | 4 | 0 | 0 | 0 | 4 |
-| **All** | **85** | **2** | **0** | **4** | **79** |
+| **All** | **85** | **3** | **0** | **4** | **78** |
 
 <!-- END catalog:summary -->
 
@@ -78,7 +78,7 @@ The starred papers (★) are a shorter route through the field.
 - [ ] Tarjan (1972), [Depth-First Search and Linear Graph Algorithms](https://doi.org/10.1137/0201010)
 - [ ] Edmonds, Karp (1972), [Theoretical Improvements in Algorithmic Efficiency for Network Flow Problems](https://doi.org/10.1145/321694.321699)
 - [ ] Megiddo (1974), [Optimal flows in networks with multiple sources and sinks](https://doi.org/10.1007/bf01585506)
-- [ ] Dinitz, Karzanov, Lomonosov (1976), [On the structure of a family of minimum weighted cuts in a graph](https://alexander-karzanov.net/ScannedOld/76_cactus_transl.pdf)
+- [x] Dinitz, Karzanov, Lomonosov (1976), [On the structure of the system of minimum edge cuts of a graph](https://alexander-karzanov.net/ScannedOld/76_syst-min-cuts_001.pdf): [lean4-dinitz1976](https://github.com/formal-network-science/lean4-dinitz1976)
 - [ ] Garey, Johnson, Stockmeyer (1976), [Some simplified NP-complete graph problems](https://doi.org/10.1016/0304-3975(76)90059-1)
 - [ ] Bhatt, Leighton (1984), [A framework for solving VLSI graph layout problems](https://doi.org/10.1016/0022-0000(84)90071-0)
 - [ ] Karzanov, Timofeev (1986), [Efficient algorithm for finding all minimal edge cuts of a nonoriented graph](https://doi.org/10.1007/BF01074775)
