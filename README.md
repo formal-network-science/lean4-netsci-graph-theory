@@ -24,12 +24,12 @@ its results are proved by the paper's own arguments, and an audit reports its er
 
 | Family | Papers | Formalized | In progress | Partly covered | To do |
 | --- | ---: | ---: | ---: | ---: | ---: |
-| [1. Degree sequences and realizations](#1-degree-sequences-and-realizations) | 16 | 0 | 0 | 2 | 14 |
+| [1. Degree sequences and realizations](#1-degree-sequences-and-realizations) | 16 | 0 | 0 | 3 | 13 |
 | [2. Paths, cuts and connectivity](#2-paths-cuts-and-connectivity) | 49 | 3 | 0 | 2 | 44 |
 | [3. Counting and graph invariants](#3-counting-and-graph-invariants) | 13 | 0 | 0 | 0 | 13 |
 | [4. Extremal problems](#4-extremal-problems) | 3 | 0 | 0 | 0 | 3 |
 | [5. Graph isomorphism](#5-graph-isomorphism) | 4 | 0 | 0 | 0 | 4 |
-| **All** | **85** | **3** | **0** | **4** | **78** |
+| **All** | **85** | **3** | **0** | **5** | **77** |
 
 <!-- END catalog:summary -->
 
@@ -60,7 +60,7 @@ The starred papers (★) are a shorter route through the field.
 - [ ] ★ Hakimi (1962), [On Realizability of a Set of Integers as Degrees of the Vertices of a Linear Graph. I](https://doi.org/10.1137/0110037), partly covered by lean4-fosdick2018
 - [ ] Kleitman, Wang (1973), [Algorithms for constructing graphs and digraphs with given valences and factors](https://doi.org/10.1016/0012-365x(73)90037-x)
 - [ ] Eggleton, Holton (1979), [The graph of type (0, ∞, ∞) realizations of a graphic sequence](https://doi.org/10.1007/bfb0102683)
-- [ ] Taylor (1981), [Constrained switchings in graphs](https://doi.org/10.1007/bfb0091828)
+- [ ] Taylor (1981), [Constrained switchings in graphs](https://doi.org/10.1007/bfb0091828), partly covered by lean4-fosdick2018, lean4-netsci
 - [ ] Kim, Toroczkai, Erdős, Miklós, Székely (2009), [Degree-based graph construction](https://doi.org/10.1088/1751-8113/42/39/392001)
 - [ ] Tripathi, Venugopalan, West (2010), [A short constructive proof of the Erdős–Gallai characterization of graphic lists](https://doi.org/10.1016/j.disc.2009.09.023)
 - [ ] Erdős, Király, Miklós (2013), [On the Swap-Distances of Different Realizations of a Graphical Degree Sequence](https://doi.org/10.1017/S0963548313000096)

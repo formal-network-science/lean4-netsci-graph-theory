@@ -197,7 +197,11 @@ title = "Constrained switchings in graphs"
 url = "https://doi.org/10.1007/bfb0091828"
 kind = "theory"
 root = "Taylor1981"
-status = "todo"
+status = "partial"
+covered_by = [
+  { repo = "lean4-netsci", what = "the theorem for simple graphs: any two with the same degrees are joined by switchings (SimpleGraph.reflTransGen_switchStep)" },
+  { repo = "lean4-fosdick2018", what = "the theorem for connected graphs, simple, with parallel edges, and with self-loops, through connected graphs (External.Taylor1981.connected_switching_connected, Fosdick2018.swapsWithin_connected_multigraph)" },
+]
 
 [[paper]]
 id = "kim2009"
@@ -275,7 +279,7 @@ url = "https://doi.org/10.4064/fm-10-1-96-115"
 kind = "theory"
 root = "Menger1927"
 status = "formalized"
-commit = "1af941fccf821bcb921aebd7c55a69c751f7de96"
+commit = "6011f16f8a4aa09a5501200a9a881ec68731ddd4"
 starred = true
 
 [[paper]]
@@ -303,7 +307,7 @@ root = "Ford1956"
 status = "partial"
 covered_by = [
   { repo = "lean4-nagamochi1992", what = "the max-flow min-cut theorem for undirected networks with real capacities, from the theorem of CSLib Frontier (External.MaxFlowMinCut)" },
-  { repo = "lean4-goldberg1984", what = "the max-flow min-cut theorem for directed networks with real capacities, proved with augmenting paths from a maximum flow (External.MaxFlowMinCut)" },
+  { repo = "lean4-goldberg1984", what = "the max-flow min-cut theorem for directed networks with real capacities, from the theorem of CSLib Frontier (External.MaxFlowMinCut)" },
 ]
 starred = true
 
@@ -391,7 +395,7 @@ url = "https://alexander-karzanov.net/ScannedOld/76_syst-min-cuts_001.pdf"
 kind = "theory"
 root = "Dinitz1976"
 status = "formalized"
-commit = "956793f7a70e0f0e2f483377eecde17f358729c7"
+commit = "80d200b3da03fa02211d1d8ae2a459903d4943e2"
 note = "In Studies in Discrete Optimization (A. A. Fridman, ed.), Nauka, Moscow (1976), pp. 290-306; in Russian. English translation of Sections 1 to 5 by A. V. Karzanov: https://alexander-karzanov.net/ScannedOld/76_cactus_transl.pdf"
 
 [[paper]]
@@ -515,7 +519,7 @@ url = "https://doi.org/10.1137/0405004"
 kind = "theory+algorithm"
 root = "Nagamochi1992"
 status = "formalized"
-commit = "8b0d817a1ef2a510cde1fa489c44a80cf36e13da"
+commit = "61dde3328f324766022ae026149372e159e9531f"
 builds_on = ["nagamochi1992-sparse", "ford1956"]
 
 [[paper]]
