@@ -303,6 +303,7 @@ root = "Ford1956"
 status = "partial"
 covered_by = [
   { repo = "lean4-nagamochi1992", what = "the max-flow min-cut theorem for undirected networks with real capacities, from the theorem of CSLib Frontier (External.MaxFlowMinCut)" },
+  { repo = "lean4-goldberg1984", what = "the max-flow min-cut theorem for directed networks with real capacities, proved with augmenting paths from a maximum flow (External.MaxFlowMinCut)" },
 ]
 starred = true
 

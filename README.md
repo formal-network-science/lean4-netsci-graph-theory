@@ -71,7 +71,7 @@ The starred papers (★) are a shorter route through the field.
 
 - [x] ★ Menger (1927), [Zur allgemeinen Kurventheorie](https://doi.org/10.4064/fm-10-1-96-115): [lean4-menger1927](https://github.com/formal-network-science/lean4-menger1927)
 - [ ] Whitney (1932), [Congruent Graphs and the Connectivity of Graphs](https://doi.org/10.2307/2371086)
-- [ ] ★ Ford, Fulkerson (1956), [Maximal Flow Through a Network](https://doi.org/10.4153/CJM-1956-045-5), partly covered by lean4-nagamochi1992
+- [ ] ★ Ford, Fulkerson (1956), [Maximal Flow Through a Network](https://doi.org/10.4153/CJM-1956-045-5), partly covered by lean4-goldberg1984, lean4-nagamochi1992
 - [ ] ★ Gomory, Hu (1961), [Multi-Terminal Network Flows](https://doi.org/10.1137/0109047)
 - [ ] Nash-Williams (1961), [Edge-Disjoint Spanning Trees of Finite Graphs](https://doi.org/10.1112/jlms/s1-36.1.445)
 - [ ] Tutte (1961), [On the Problem of Decomposing a Graph into n Connected Factors](https://doi.org/10.1112/jlms/s1-36.1.221)
